@@ -81,24 +81,6 @@ currently   : "Turning caffeine into code since day one"
 
 ---
 
-## 🌸 Contributions &nbsp;`<< 貢献 >>`
-
-**GitHub Activity**
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tg1106&theme=tokyo-night&hide_border=true&area=true&color=a78bfa&line=7c3aed&point=c4b5fd" width="95%" />
-</div>
-
-<br/>
-
-**LeetCode**
-
-<div align="center">
-  <img src="https://leetcard.jacoblin.cool/tg1106?theme=dark&font=Fira%20Code&ext=heatmap&border=0" />
-</div>
-
----
-
 ## 🎯 Current Focus &nbsp;`<< 修行中 >>`
 
 ```
@@ -118,6 +100,9 @@ currently   : "Turning caffeine into code since day one"
 ## 🔗 Connect With Me &nbsp;`<< 連絡先 >>`
 
 <div align="center">
+  <a href="https://tharungopinath.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-%23FF7F50.svg?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
   <a href="https://www.linkedin.com/in/tg1106">
     <img src="https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
