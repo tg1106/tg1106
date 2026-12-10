@@ -13,6 +13,7 @@ Computer Science undergraduate at **VIT Chennai** (2024 – 2028), working on ma
 |---|---|
 | [**Build GPT from Scratch**](https://github.com/tg1106/Build-GPT-Tokenizer-from-Scratch) | Character-level GPT on tiny Shakespeare, built step by step: tokenizer, autograd engine, bigram model in NumPy and PyTorch. Attention is next. In progress. |
 | [**Solar Irradiance Forecasting, India**](https://github.com/tg1106/solar-irradiance-india) | Day-ahead solar and wind forecasting at 8 Indian stations with LSTM and Transformer models, plus an ablation study. Paper in preparation. |
+| [**Library Seat Availability**](https://github.com/tg1106/SeatCapture-YOLO11) | Detects free, away and taken seats from a camera with YOLO11 and shows live counts on a phone page. |
 | [**SRE Incident Response Simulator**](https://github.com/tg1106/SRE-Incident-Response-Simulator) | A reinforcement learning environment (OpenEnv) where agents handle simulated production incidents. |
 | [**Agentic IDE on AWS**](https://github.com/tg1106/Agentic-IDE-AWS) | Browser IDE with a write, run, fix agent, deployed on AWS with Terraform. |
 | [**Portfolio**](https://github.com/tg1106/Portfolio) | My hand-built pixel-beach portfolio site: [tharungopinath.vercel.app](https://tharungopinath.vercel.app) |
@@ -34,6 +35,6 @@ Computer Science undergraduate at **VIT Chennai** (2024 – 2028), working on ma
 
 ## Connect
 
-[Portfolio](https://tharungopinath.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tg1106)
+[Portfolio](https://tharungopinath.vercel.app) · [LinkedIn](https://www.linkedin.com/in/tharun-gopinath)
 
 Outside code: anime, competitive programming and coffee.
