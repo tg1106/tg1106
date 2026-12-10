@@ -11,7 +11,7 @@ Computer Science undergraduate at **VIT Chennai** (2024 – 2028), working on ma
 
 | Project | What it is |
 |---|---|
-| [**Build GPT from Scratch**](https://github.com/tg1106/Build-GPT-Tokenizer-from-Scratch) | Character-level GPT on tiny Shakespeare, built step by step: tokenizer, autograd engine, bigram model in NumPy and PyTorch. Attention is next. In progress. |
+| [**Build GPT from Scratch**](https://github.com/tg1106/shakespeare-gpt) | Character-level GPT on tiny Shakespeare, built step by step: tokenizer, autograd engine, bigram model in NumPy and PyTorch. Attention is next. In progress. |
 | [**Solar Irradiance Forecasting, India**](https://github.com/tg1106/solar-irradiance-india) | Day-ahead solar and wind forecasting at 8 Indian stations with LSTM and Transformer models, plus an ablation study. Paper in preparation. |
 | [**Library Seat Availability**](https://github.com/tg1106/SeatCapture-YOLO11) | Detects free, away and taken seats from a camera with YOLO11 and shows live counts on a phone page. |
 | [**SRE Incident Response Simulator**](https://github.com/tg1106/SRE-Incident-Response-Simulator) | A reinforcement learning environment (OpenEnv) where agents handle simulated production incidents. |
